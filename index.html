@@ -1,0 +1,34 @@
+
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>My Calculator</title>
+    <link rel="stylesheet" href="style.css">
+    <script src="app.js" defer></script>
+</head>
+
+<body>
+    <main>
+        <h1>My Calculator</h1>
+
+        <label for="a">First Number</label>
+        <input type="number" id="a" placeholder="Enter first number">
+
+        <label for="b">Second Number</label>
+        <input type="number" id="b" placeholder="Enter second number">
+
+        <div id="operations">
+            <button data-op="+">Addition (+)</button>
+            <button data-op="-">Subtraction (-)</button>
+            <button data-op="*">Multiplication (*)</button>
+            <button data-op="/">Division (/)</button>
+        </div>
+
+        <p id="result" role="status">Result will appear here.</p>
+    </main>
+</body>
+
+</html>
